@@ -1,0 +1,31 @@
+h1 {
+    text-align: center;
+    justify-content: center;
+    color: blueviolet;
+}
+a {
+    font-size: large;
+    color: aqua;
+    margin-right: 70px;
+}
+.navUL {
+    display: flex;
+    background-color: rosybrown(25, 39, 196);
+}
+table {
+    border-collapse: collapse; width: 100%;
+}
+th, td {
+    border: 1px solid #ddd; padding: 8px;
+}
+th {
+    background-color: #f4f4f4;
+}
+h2 {
+    margin-bottom: 15px;
+    color: #222;
+    border-bottom: 2px solid #ff9800;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+

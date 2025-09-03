@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Portfolio</title>
+  <Link rel="stylesheet" href="style.css" >
+  
+</head>
+<body>
+  <!-- En-tête -->
+  <header>
+    <h1>Bienvenue sur mon Portfolio</h1>
+    <nav>
+      <ul class="navUL">
+        <a href="#about">À propos</a>
+        <a href="#projects">Projets</a>
+        <a href="#media">Médias</a>
+        <a href="#contact">Contact</a>
+      </ul>
+    </nav>
+  </header>
+  
+  
+  
+  <!-- Section À propos -->
+  <main>
+
+    <section id="about">
+
+      <h2>À propos de moi</h2>
+      <p>Bonjour ! Je m'appelle John Doe, un développeur web passionné par la création de sites modernes et interactifs.</p>
+
+      <h3>Mes Compétences</h3>
+      <!-- Tableau -->
+      <table border="1">
+        <tr>
+          <th>Compétence</th>
+          <th>Niveau</th>
+        </tr>
+        <tr>
+          <td>HTML & CSS</td>
+          <td>Avancé</td>
+        </tr>
+        <tr>
+          <td>JavaScript</td>
+          <td>Intermédiaire</td>
+        </tr>
+        <tr>
+          <td>React</td>
+          <td>Débutant</td>
+        </tr>
+      </table>
+    </section>
+     <!-- Section Projets -->
+    <section id="projects">
+      <h2>Mes Projets</h2>
+      <!-- Liste -->
+      <ul>
+        <li><a href="projet1.html">Portfolio personnel</a></li>
+        <li><a href="projet2.html">Boutique en ligne</a></li>
+        <li><a href="projet3.html">Plateforme de blog</a></li>
+      </ul>
+    </section>
+    <!-- Section Médias -->
+    <section id="media">
+      <h2>Médias</h2>
+
+      <h3>Vidéo de présentation</h3>
+      <video width="320" controls>
+        <source src="media/test.mp4" type="video/mp4" >
+        Votre navigateur ne supporte pas la vidéo.
+      </video>
+
+      <h3>Podcast / Audio</h3>
+      <audio controls>
+        <source src="media/test.mp3" type="audio/mp3">
+        Votre navigateur ne supporte pas l'audio.
+      </audio>
+    </section>
+    <!-- Formulaire de contact -->
+    <section id="contact">
+      <h2>Contactez-moi</h2>
+      <form action="submit_form.php" method="post">
+        <label for="name">Nom :</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email :</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="message">Message :</label><br>
+        <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+<!-- Pied de page -->
+  <footer>
+    <p>&copy; 2025 John Doe - Tous droits réservés</p>
+  </footer>
+  </body>
+</html>
