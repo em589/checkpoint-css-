@@ -4,36 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mon Portfolio</title>
-  <Link rel="stylesheet" href="style.css" >
-  
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <!-- En-tête -->
   <header>
     <h1>Bienvenue sur mon Portfolio</h1>
-    <nav>
-      <ul class="navUL">
-        <a href="#about">À propos</a>
-        <a href="#projects">Projets</a>
-        <a href="#media">Médias</a>
-        <a href="#contact">Contact</a>
-      </ul>
+    <nav class="navUL">
+      <a class="lien" href="#about">À propos</a>
+      <a class="lien" href="#resume">Résumé</a>
+      <a class="lien" href="#projects">Projets</a>
+      <a class="lien" href="#media">Médias</a>
+      <a class="lien" href="#contact">Contact</a>
     </nav>
   </header>
-  
-  
-  
-  <!-- Section À propos -->
+
   <main>
-
+    <!-- Section À propos -->
     <section id="about">
-
       <h2>À propos de moi</h2>
+      
       <p>Bonjour ! Je m'appelle John Doe, un développeur web passionné par la création de sites modernes et interactifs.</p>
 
       <h3>Mes Compétences</h3>
-      <!-- Tableau -->
-      <table border="1">
+      <table>
         <tr>
           <th>Compétence</th>
           <th>Niveau</th>
@@ -52,23 +46,53 @@
         </tr>
       </table>
     </section>
-     <!-- Section Projets -->
-    <section id="projects">
-      <h2>Mes Projets</h2>
-      <!-- Liste -->
+
+    <!-- Section Résumé -->
+    <section id="resume">
+      <h2>Résumé</h2>
+      <h3>Éducation</h3>
       <ul>
-        <li><a href="projet1.html">Portfolio personnel</a></li>
-        <li><a href="projet2.html">Boutique en ligne</a></li>
-        <li><a href="projet3.html">Plateforme de blog</a></li>
+        <li>Licence en Informatique – Université de Tunis (2022)</li>
+        <li>Baccalauréat Scientifique – Lycée X (2019)</li>
+      </ul>
+      <h3>Expérience</h3>
+      <ul>
+        <li>Développeur Frontend – Startup WebTech (2024)</li>
+        <li>Stage en Développement Web – Agence Digitale (2023)</li>
+      </ul>
+      <h3>Certifications</h3>
+      <ul>
+        <li>Certification JavaScript – CodeWars</li>
+        <li>Certification HTML & CSS – OpenClassrooms</li>
       </ul>
     </section>
+
+    <!-- Section Projets -->
+    <section id="projects">
+      <h2>Mes Projets</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          
+          <p><a href="projet1.html">Portfolio personnel</a></p>
+        </div>
+        <div class="project-card">
+          
+          <p><a href="projet2.html">Boutique en ligne</a></p>
+        </div>
+        <div class="project-card">
+        
+          <p><a href="projet3.html">Plateforme de blog</a></p>
+        </div>
+      </div>
+    </section>
+
     <!-- Section Médias -->
     <section id="media">
       <h2>Médias</h2>
 
       <h3>Vidéo de présentation</h3>
       <video width="320" controls>
-        <source src="media/test.mp4" type="video/mp4" >
+        <source src="media/test.mp4" type="video/mp4">
         Votre navigateur ne supporte pas la vidéo.
       </video>
 
@@ -78,6 +102,7 @@
         Votre navigateur ne supporte pas l'audio.
       </audio>
     </section>
+
     <!-- Formulaire de contact -->
     <section id="contact">
       <h2>Contactez-moi</h2>
@@ -88,16 +113,17 @@
         <label for="email">Email :</label><br>
         <input type="email" id="email" name="email" required><br><br>
 
-        <label for="message">Message :</label><br>
+       f <label for="message">Message :</label><br>
         <textarea id="message" name="message" rows="4" required></textarea><br><br>
 
         <button type="submit">Envoyer</button>
       </form>
     </section>
   </main>
-<!-- Pied de page -->
+
+  <!-- Pied de page -->
   <footer>
     <p>&copy; 2025 John Doe - Tous droits réservés</p>
   </footer>
-  </body>
-</html>
+</body>
+</html>f
